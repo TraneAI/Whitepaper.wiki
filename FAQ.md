@@ -1,6 +1,7 @@
 ## Frequently Asked Questions
 
 > What will happen to unsold tokens?
+
 The TraneAI TGE smart contract is set to only create (mint) tokens as it accepts ETH. Therefore, there will be no unsold tokens remaining after the TGE has been finalized and the total supply will be calculated by the amount in reserve (500 million) along with the amount that is sold during the TGE.
 
 > Can I participate in the TGE with a cryptocurrency other than ETH?
